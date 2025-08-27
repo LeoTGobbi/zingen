@@ -6,7 +6,7 @@
 
   display: flex;
   align-items: center;
-  justify-items: center;
+  justify-content: center;
   width: fit-content;
 
   border-radius: .5rem;
@@ -15,7 +15,7 @@
 
   cursor: pointer;
 
-  background-color: var(--btn-bg-color);
+  background: var(--btn-bg-color);
   color: var(--btn-color);
 }
 
@@ -59,7 +59,7 @@
   }
     &::after {
       content: attr(aria-label);
-      background: var(--brn-bg-color);
+      background: var(--btn-bg-color);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
